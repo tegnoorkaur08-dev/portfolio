@@ -4,7 +4,20 @@
   "outputDirectory": ".",
   "trailingSlash": true,
   "redirects": [
-    { "source": "/fino", "destination": "https://askfino.vercel.app/", "permanent": true },
-    { "source": "/fino/:path*", "destination": "https://askfino.vercel.app/:path*", "permanent": true }
+    {
+      "source": "/fino",
+      "destination": "https://askfino.vercel.app/",
+      "permanent": true
+    },
+    {
+      "source": "/fino/",
+      "destination": "https://askfino.vercel.app/",
+      "permanent": true
+    },
+    {
+      "source": "/fino/:path+",
+      "destination": "https://askfino.vercel.app/:path+",
+      "permanent": true
+    }
   ]
 }
